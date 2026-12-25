@@ -8,7 +8,7 @@ The School of Physics has launched a named postdoctoral fellowship, interested c
 
 **Undergraduate and Master's Students**
 
-Undergraduates and master's students are welcome to reach out. Prof. Ghosh receives cold emails from students everyday but does reply to interested students. The group does not take high-school students. Please mention what interests you about our work and describe any relevant computing skills you possess. Do not send LLM-generated nonsense.
+We are currently not taking on new undergraduates or master's students, but if you have an unusually strong fit, you are welcome to reach out. Prof. Ghosh receives cold emails from students everyday but does reply to interested students. The group does not take high-school students. Please mention what interests you about our work and describe any relevant computing skills you possess. Do not send LLM-generated emails.
 
 You can also learn about AI-physics research through the [jounral club](https://outlook.office365.com/groups/groupsubscription?action=join&smtp=thelearningcurve%40groups.gatech.edu&bO=true) run by physics graduate students.
 
